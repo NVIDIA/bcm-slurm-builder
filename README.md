@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> As of 06/22/2026 this project has been deprecated.
+
 # bcm-slurm-builder
 Tool to build slurm packages for use in a BCM cluster.
 
